@@ -38,11 +38,11 @@ docker compose up --build -d
 ```mermaid
 graph LR
     subgraph Ingestion ["Офлайн-контур (Ingestion)"]
-        A["Индексация документов<br>(фоновый процесс, свой SLA)"]
+        A["Индексация документов<br>(фоновый процесс)"]
     end
 
     subgraph VectorDB ["Векторная БД"]
-        B[("Qdrant")]
+        B[("Векторная БД")]
     end
 
     subgraph Query ["Онлайн-контур (Query)"]
